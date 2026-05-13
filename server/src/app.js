@@ -25,4 +25,8 @@ app.get("/*name", (req, res) => {
   res.sendFile("index.html", { root: "public" });
 });
 
+app.get("/helth", (req, res) => {
+  res.send("OK");
+});
+
 export default app;
